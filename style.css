@@ -1,0 +1,275 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    height:80px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 8%;
+
+    background:rgba(0,0,0,.45);
+    backdrop-filter:blur(25px);
+
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid rgba(255,255,255,.2);
+}
+
+.logo span{
+    font-size:1.8rem;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,.90) 0%,
+            rgba(0,0,0,.70) 35%,
+            rgba(0,0,0,.25) 65%,
+            rgba(0,0,0,.10) 100%
+        ),
+        url("images/hero-phone.png");
+
+    background-size:cover;
+    background-position:center right;
+    background-repeat:no-repeat;
+}
+
+.hero-content{
+    max-width:650px;
+}
+
+.tag{
+    color:#00a8ff;
+    font-size:1.1rem;
+    font-weight:600;
+}
+
+.hero h1{
+    font-size:5rem;
+    line-height:1;
+    margin:25px 0;
+    font-weight:800;
+}
+
+.hero h1 span{
+    color:#00a8ff;
+}
+
+.hero p{
+    color:#c9c9c9;
+    font-size:1.5rem;
+    line-height:1.5;
+    margin-bottom:50px;
+}
+
+/* BUTTONS */
+
+.hero-buttons{
+    display:flex;
+    gap:25px;
+    margin-bottom:70px;
+}
+
+.btn{
+    background:#0096ff;
+    color:white;
+    text-decoration:none;
+    padding:18px 40px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+.btn-outline{
+    border:2px solid #0096ff;
+    color:#0096ff;
+    text-decoration:none;
+    padding:18px 40px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+/* FEATURES */
+
+.hero-features{
+    display:flex;
+    gap:70px;
+}
+
+.hero-features h3{
+    color:#00a8ff;
+    margin-bottom:8px;
+}
+
+.hero-features p{
+    font-size:.95rem;
+    margin:0;
+}
+
+/* SECTIONS */
+
+section{
+    padding:120px 8%;
+}
+
+section h2{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:70px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:
+        repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#111;
+    border:1px solid #1d1d1d;
+    border-radius:30px;
+    padding:50px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    border-color:#0096ff;
+    transform:translateY(-8px);
+}
+
+.icon{
+    font-size:3rem;
+    margin-bottom:25px;
+}
+
+/* GALLERY */
+
+.gallery{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:30px;
+}
+
+/* CONTACT */
+
+#contact{
+    text-align:center;
+}
+
+#contact p{
+    padding-bottom: 5px;
+    margin-bottom:20px;
+    font-size:1.2rem;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    border-top:1px solid #1f1f1f;
+    color:#888;
+}
+
+/* MOBILE */
+
+@media(max-width:950px){
+
+    nav{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+        gap:20px;
+    }
+
+    nav ul{
+        gap:20px;
+    }
+
+    .hero{
+        text-align:center;
+        justify-content:center;
+        background-position:75% center;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero p{
+        font-size:1.2rem;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .hero-features{
+        flex-direction:column;
+        gap:30px;
+    }
+}
